@@ -1,0 +1,15 @@
+# Claude Code local settings (personal overrides, not for sharing)
+.claude/settings.local.json
+
+# Optional: uncomment these lines if you want to keep your personal
+# idea data private and not push it to GitHub
+# INDEX.md
+# ideas/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
